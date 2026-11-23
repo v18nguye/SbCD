@@ -76,10 +76,12 @@ We thank the authors and contributors for making their code publicly available.
 If you find SbCD useful in your research, please consider citing our paper. We also appreciate your support in sharing our work with the community.
 
 ```bibtex
-@article{nguyen2026symmetry,
-  title={Symmetry-Breaking De Novo Crystal Generation via Markovian Jump Diffusion},
-  author={Nguyen, Van Khoa and Kalousis, Alexandros},
-  journal={arXiv preprint arXiv:2608.13457},
-  year={2026}
+@inproceedings{
+nguyen2026symmetrybreaking,
+title={Symmetry-Breaking De Novo Crystal Generation via Markovian Jump Diffusion},
+author={Van Khoa Nguyen and Alexandros Kalousis},
+booktitle={AI for Accelerated Materials Design - NeurIPS 2026},
+year={2026},
+url={https://openreview.net/forum?id=Kbogk21Ret}
 }
 ```
