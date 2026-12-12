@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1322867963.svg)](https://doi.org/10.5281/zenodo.25134359)
 # [Symmetry-Breaking De Novo Crystal Generation via Markovian Jump Diffusion](https://arxiv.org/abs/2608.13457)
 #### Authors: [Van Khoa Nguyen](https://scholar.google.com/citations?user=UDVkJKcAAAAJ&hl=en&authuser=1), [Alexandros Kalousis](https://scholar.google.com/citations?hl=en&user=uVkn9UEAAAAJ&view_op=list_works&sortby=pubdate)
 
